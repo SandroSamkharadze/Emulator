@@ -283,7 +283,7 @@ public:
 int main(int argc, char* argv[]) {
     CPU cpu{};
     
-    // NOTE: Keep this commented out until you actually have the file in your folder!
+    // NOTE: File needed, or change to desired file
      if (!cpu.loadROM("Tank.ch8")) {
           return -1;
       }
